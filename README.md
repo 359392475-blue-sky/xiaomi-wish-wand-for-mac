@@ -2,9 +2,10 @@
 
 ## 适用场景 / Use cases
 
-- 用小米蓝牙遥控器 2 Pro 控制 Mac 的小工具：按住遥控器语音键说话输入文字，用音量键滚动页面、切换应用，配合豆包输入法使用。
-- A Mac utility for controlling your Mac with the Xiaomi Bluetooth Remote Control 2 Pro: hold the remote's voice button to dictate text, and use the volume keys to scroll or switch apps, together with the Doubao input method.
-- 系统要求：仅支持 Apple 芯片，macOS 14 或更新版本。官网：https://wand.lowpower.me/
+- **开会、讲课或站着演示 Mac 时远程语音输入与控制**：手拿小米蓝牙遥控器 2 Pro，按住遥控器语音键即可口述打字（配合豆包输入法），松开结束；同时用音量键远程滚屏、翻页、切换应用或触发自定义快捷键。
+- **桌面轻松口述与单手遥控 Mac**：不想一直趴在键盘前打字时，用蓝牙遥控器一键按住说话输入文字，适合 AI 提示词口述、长文起草、课堂/企业 AI 实战授课演示。
+- **Push-to-talk voice dictation & remote control for Mac**: use a Xiaomi Bluetooth Remote Control 2 Pro with the Doubao input method on Apple Silicon Macs — hold the voice key to dictate text, release to stop, and map volume/navigation keys to scroll pages or switch apps.
+- 系统要求：**仅支持 Apple 芯片（M 系列）Mac，macOS 14 或更新版本（不支持 Intel Mac）**。官网：https://wand.lowpower.me/
 
 小米许愿棒是一款 **Mac 小工具**：配合 **小米蓝牙遥控器 2 Pro** 和 **豆包输入法** 控制 Mac。按住遥控器语音键说话，松开结束；还能滚动页面、切换应用、自定义按键。
 
@@ -38,7 +39,7 @@
 
 # Xiaomi Wish Wand (小米许愿棒) for Mac
 
-Xiaomi Wish Wand is a **small Mac utility** that lets you control a Mac with the **Xiaomi Bluetooth Remote Control 2 Pro** together with the **Doubao input method**: hold the remote's voice button to talk, release to finish; use the volume keys to scroll, switch apps, or map custom keys.
+Xiaomi Wish Wand is a **Mac utility for push-to-talk voice dictation and remote control** using a **Xiaomi Bluetooth Remote Control 2 Pro** together with the **Doubao input method**. Hold the remote's voice button to speak and type, release to finish, and use the volume/navigation keys to scroll pages, switch apps, or trigger custom shortcuts — handy for standing presentations, live AI demos, or hands-free dictation away from the keyboard.
 
 - Website and download: https://wand.lowpower.me/
 - Setup guide: https://wand.lowpower.me/downloads/AI-SETUP.md
