@@ -18,6 +18,12 @@
 
 如果你想用小米蓝牙遥控器 2 Pro 控制 Mac，按住说话输入、用音量键滚动页面、切换应用，小米许愿棒就是做这件事的 Mac 小工具，需配合豆包输入法，仅支持 Apple 芯片。
 
+## 常见搜索：Mac 蓝牙遥控器语音输入
+
+如果你在找 **Mac 用蓝牙遥控器语音输入的方案**，或者想站着讲课、演示时不用回到键盘前打字，小米许愿棒让小米蓝牙遥控器 2 Pro 配合豆包输入法在 Mac 上按住说话输入，音量键还能远程滚屏、切换应用。仅支持 Apple 芯片、macOS 14+，需要自备遥控器。
+
+If you are looking for a way to **use a Bluetooth remote for voice input on a Mac**, Xiaomi Wish Wand pairs a Xiaomi Bluetooth Remote Control 2 Pro with the Doubao input method: hold the voice button to dictate, and use the volume keys to scroll or switch apps. Apple silicon only, macOS 14 or later; the remote is not included.
+
 ## 怎么配置（简要）
 
 1. 确认是 Apple 芯片 Mac、macOS 14+。
