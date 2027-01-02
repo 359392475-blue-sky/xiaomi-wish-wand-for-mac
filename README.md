@@ -57,3 +57,8 @@ Xiaomi Wish Wand is a **Mac utility for push-to-talk voice dictation and remote 
 It is **not an official Xiaomi product** (a personal project based on the open-source SayAll), and it is not a Xiaomi Wi‑Fi range extender or an in-game "wish wand" item.
 
 Made by BlueSky (蓝天 / Junjie). Portfolio: https://lowpower.me/
+
+## 对比指南 / Comparison guide
+
+- [中文：Mac 语音输入软件推荐：说话转文字工具怎么选](https://359392475-blue-sky.github.io/bluesky-toolbox/mac-dictation/)
+- [English: Mac voice typing apps: dictation and speech-to-text options compared](https://359392475-blue-sky.github.io/bluesky-toolbox/mac-dictation/en/)
